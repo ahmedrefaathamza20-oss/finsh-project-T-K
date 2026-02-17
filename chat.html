@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>  صفحة الترجمه من الكلام الى الاشاره  </title>
+</head>
+<body>
+   <div class="page">
+        <!-- السايد بارر -->
+                    <div class="sidenav">
+                <div class="sidenav-logo">
+                <img src="assets/img/part left.jpeg" alt="">
+                </div>
+                <div class="sidenav-a">
+                <a href="home-page.html">
+                <img src="assets/img/Vector-home-page.png" alt="">
+                <span>الصفجه الرائسية</span>
+            </a>
+            <a href="meeting-1.html">
+                    <img src="assets/img/Vector-meeting.png" alt="">
+
+                    <span>اجتماع</span>
+            </a>
+            <a href="choos-translation.html">
+                <img src="assets/img/Vector-translation.png" alt="">    
+                <span> الترجمه</span>
+            </a>
+            <a href="Courses.html">
+                <img src="assets/img/Vector-courses.png" alt="">
+                <span>الكورسات </span>
+            </a>
+            <a href="#contact">
+                <img src="assets/img/Vector-camira.png" alt="">
+                <span>  فحص بالكاميرا</span>
+            </a>
+            <a href="#contact">
+                <img src="assets/img/Vector-tran-pdf.png" alt="">
+                <span> ترجمهpdf</span>
+            </a>
+            <a href="page-account.html">
+                <img src="assets/img/Vector-profilr.png" alt="">
+                <span>  حسابي</span>
+            </a>
+            
+            </div>
+            </div>
+          <div class="chat-main">
+                       
+        
+                     <div class="chat-wrap">
+    <!-- Header -->
+    <header class="chat-header">
+      <button class="btn ghost" id="btnBack">رجوع</button>
+
+      <div class="chat-title">
+        <h1>محادثة</h1>
+        <div class="chat-sub">
+          <span id="peerName">محمد</span>
+          <span class="dot"></span>
+          <span id="peerStatus" class="status">متصل الآن</span>
+        </div>
+      </div>
+
+      <div class="peer-avatar" id="peerAvatar" aria-hidden="true"></div>
+    </header>
+
+    <!-- Messages -->
+    <main class="chat-body" id="chatBody">
+      <div class="messages" id="messages"></div>
+
+      <div class="typing" id="typing" hidden>
+        <span id="typingName">محمد</span> يكتب
+        <span class="typing-dots"><i></i><i></i><i></i></span>
+      </div>
+    </main>
+
+    <!-- Composer -->
+    <footer class="chat-composer">
+      <button class="btn icon" id="btnMic" title="تسجيل صوتي (شكل فقط)">🎙</button>
+
+      <div class="input-wrap">
+        <input id="messageInput" type="text" placeholder="اكتب رسالتك..." autocomplete="off" />
+        <button class="btn primary" id="btnSend">إرسال</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Reaction menu (يظهر عند الضغط على الرسالة) -->
+  <div class="reactions-pop" id="reactionsPop" hidden>
+    <button data-r="👍">👍</button>
+    <button data-r="❤️">❤️</button>
+    <button data-r="😂">😂</button>
+    <button data-r="😮">😮</button>
+    <button data-r="👏">👏</button>
+    <button data-r="🔥">🔥</button>
+  </div>
+     
+   </div>
+       <script src="assets/js/chat.js"></script>  
+</body>
+</html>
